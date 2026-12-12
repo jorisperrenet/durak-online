@@ -8,37 +8,56 @@
     <script>
       try { document.documentElement.classList.toggle('dark', localStorage.getItem('theme') !== 'light'); } catch (e) {}
     </script>
-    <title>Durak AI Helper — Play or Get MCTS Move Suggestions</title>
-    <meta name="description" content="Play Durak against browser AI opponents, or enter a real-life game to get MCTS move suggestions and win probabilities from a multi-threaded Rust engine." />
+    <title>Durak Helper — Play Durak Online vs AI or Get the Best Move</title>
+    <meta name="description" content="Free Durak helper: play the card game Durak online against AI bots, or enter the cards from your real game and see the best move with its win chance. 2–6 players, transfer rules." />
     <meta name="author" content="Joris Perrenet" />
-    <meta name="keywords" content="Durak, card game, MCTS, Monte Carlo Tree Search, WebAssembly, Rust, online card game, durak online, Joris Perrenet" />
     <link rel="canonical" href="https://jorisperrenet.com/durak-online/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Durak AI Helper — Play or Get MCTS Move Suggestions" />
-    <meta property="og:description" content="Play against AI opponents or enter your real-life Durak position for MCTS move suggestions and win probabilities." />
+    <meta property="og:title" content="Durak Helper — Play Durak Online vs AI or Get the Best Move" />
+    <meta property="og:description" content="Play Durak online against AI bots, or enter your real game and see the best move with its win chance." />
+    <meta property="og:site_name" content="Joris Perrenet" />
     <meta property="og:url" content="https://jorisperrenet.com/durak-online/" />
     <meta property="og:image" content="https://jorisperrenet.com/screenshots/durak-online.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Durak Online — In-game MCTS Helper" />
-    <meta name="twitter:description" content="Play Durak in your browser with a multi-threaded WebAssembly MCTS assistant." />
+    <meta name="twitter:title" content="Durak Helper — Play Durak Online vs AI" />
+    <meta name="twitter:description" content="Play Durak against AI bots or get the best move for your real-life game." />
     <meta name="twitter:image" content="https://jorisperrenet.com/screenshots/durak-online.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "Durak AI Helper",
-        "url": "https://jorisperrenet.com/durak-online/",
-        "applicationCategory": "GameApplication",
-        "operatingSystem": "Any modern web browser",
-        "isAccessibleForFree": true,
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
-        "description": "Play Durak against AI opponents or enter a real-life game to receive Monte Carlo Tree Search move suggestions."
+        "@graph": [
+          {
+            "@type": ["VideoGame", "WebApplication"],
+            "name": "Durak Helper",
+            "alternateName": ["Durak AI Helper", "Durak Online"],
+            "url": "https://jorisperrenet.com/durak-online/",
+            "description": "Play the card game Durak online against AI bots, or enter a real-life game to get the best move and its win probability.",
+            "genre": "Card game",
+            "gamePlatform": "Web browser",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Any modern web browser",
+            "numberOfPlayers": { "@type": "QuantitativeValue", "minValue": 2, "maxValue": 6 },
+            "inLanguage": "en",
+            "isAccessibleForFree": true,
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+            "image": "https://jorisperrenet.com/screenshots/durak-online.png",
+            "author": { "@type": "Person", "name": "Joris Perrenet", "url": "https://jorisperrenet.com/" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Joris Perrenet", "item": "https://jorisperrenet.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://jorisperrenet.com/projects/" },
+              { "@type": "ListItem", "position": 3, "name": "Durak Helper", "item": "https://jorisperrenet.com/durak-online/" }
+            ]
+          }
+        ]
       }
     </script>
-    <script type="module" crossorigin src="/durak-online/assets/index-D5YeLcYh.js"></script>
-    <link rel="stylesheet" crossorigin href="/durak-online/assets/index-CQ2f2Tis.css">
+    <script type="module" crossorigin src="/durak-online/assets/index-C4pvOL1v.js"></script>
+    <link rel="stylesheet" crossorigin href="/durak-online/assets/index-DNPTaAKG.css">
   </head>
   <body class="m-0 min-h-screen bg-[#f9fbff] text-gray-900 antialiased dark:bg-[#111827] dark:text-gray-100">
     <div id="app"></div>
