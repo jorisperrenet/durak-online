@@ -972,8 +972,8 @@
 >
   <section class="mx-auto w-full max-w-7xl px-4 pt-4" aria-labelledby="durak-heading">
     <div class="rounded-xl border border-gray-200 bg-white p-4 shadow-sm dark:border-gray-700 dark:bg-gray-800">
-      <h1 id="durak-heading" class="text-2xl font-bold text-gray-950 dark:text-white">Durak AI Helper</h1>
-      <p class="mt-1 text-sm leading-6 text-gray-600 dark:text-gray-300">Play a complete game against browser opponents, or mirror the cards from a real-life game and let multi-threaded MCTS rank your legal moves.</p>
+      <h1 id="durak-heading" class="text-2xl font-bold text-gray-950 dark:text-white">Durak Helper: play Durak online against AI</h1>
+      <p class="mt-1 text-sm leading-6 text-gray-600 dark:text-gray-300">Play a full game of the card game Durak against AI bots, or enter the cards from a real-life game and the helper ranks every legal move by its chance of winning.</p>
     </div>
   </section>
   <div class="mx-auto max-w-7xl px-4 py-4">
@@ -1577,4 +1577,69 @@
       </div>
     </div>
   </div>
+
+  <article class="durak-guide mx-auto w-full max-w-3xl px-4 pb-10 pt-2 text-sm leading-relaxed text-gray-700 dark:text-gray-300" aria-labelledby="durak-guide-heading">
+    <details class="guide-dd">
+      <summary class="cursor-pointer px-4 py-2.5 font-semibold"><h2 id="durak-guide-heading">How the Durak helper works</h2></summary>
+      <div class="guide-dd-body">
+      <p>The helper has two modes, which you switch with the buttons above the table.</p>
+      <ul>
+        <li><strong>Play against AI:</strong> the computer deals and you play Durak online against bots. Each opponent can be a strong AI player or a random player.</li>
+        <li><strong>Analyse a real game:</strong> enter the trump card, your six cards and each opponent's lowest trump. As the game goes on, enter the cards your opponents play. On your turn, the helper shows every legal move with its estimated chance of winning.</li>
+      </ul>
+      <p>The AI uses Monte Carlo tree search. It samples the ways the unseen cards could be divided between the players and simulates thousands of games for each move. Once the stock is empty and the remaining cards can be deduced, opponents' hands are revealed automatically. Everything runs in your browser; nothing is uploaded.</p>
+      </div>
+    </details>
+
+    <details class="guide-dd">
+      <summary class="cursor-pointer px-4 py-2.5 font-semibold"><h2>Durak rules in short</h2></summary>
+      <div class="guide-dd-body">
+      <ol>
+        <li><strong>Goal:</strong> get rid of all your cards. The last player still holding cards is the <em>durak</em> (the fool).</li>
+        <li><strong>Deal:</strong> everyone gets six cards. The next card is turned face up and sets the trump suit. The player with the lowest trump attacks first.</li>
+        <li><strong>Attack and defend:</strong> the attacker plays a card. The defender beats it with a higher card of the same suit or with any trump. Other players may add cards of a rank already on the table.</li>
+        <li><strong>Pick up:</strong> if the defender cannot or does not want to beat a card, they take all cards on the table and miss their turn to attack.</li>
+        <li><strong>Draw:</strong> after each round, players draw back up to six cards from the stock.</li>
+      </ol>
+      <p>This version supports 2–6 players and decks of 32 to 52 cards. It also supports transfer Durak (<em>perevodnoy</em>): the defender can pass the attack to the next player by playing a card of the same rank, or by showing a trump of that rank.</p>
+      </div>
+    </details>
+
+    <details class="guide-dd">
+      <summary class="cursor-pointer px-4 py-2.5 font-semibold"><h2>Is using a Durak helper cheating?</h2></summary>
+      <div class="guide-dd-body">
+      <p>The helper is meant for learning and for casual games with friends who agree to it. Use it to understand why one move is better than another, to practise against bots, or to review a game afterwards.</p>
+      </div>
+    </details>
+
+    <details class="guide-dd">
+      <summary class="cursor-pointer px-4 py-2.5 font-semibold"><h2 lang="ru">Помощник для игры в Дурака</h2></summary>
+      <div class="guide-dd-body">
+      <p lang="ru">Играйте в Дурака онлайн против компьютера или введите карты из реальной партии: помощник покажет лучший ход и вероятность выигрыша. Поддерживаются 2–6 игроков и переводной Дурак.</p>
+      </div>
+    </details>
+
+    <h2>More games and puzzles</h2>
+    <ul>
+      <li><a href="/tango/">Tango game online</a>: free, unlimited sun and moon logic puzzles.</li>
+      <li><a href="/pet-detective/">Pet Detective solver</a>: the shortest route for any Pet Detective level.</li>
+      <li><a href="/blog/project-cube/">Project Cube</a>: designing and solving a tower-building card game.</li>
+    </ul>
+  </article>
 </SiteShell>
+
+<style>
+  .durak-guide h2 { margin-top: 1.75rem; margin-bottom: 0.5rem; font-size: 1.125rem; font-weight: 700; color: rgb(3 7 18); }
+  .durak-guide p { margin-bottom: 0.75rem; }
+  .durak-guide ol { list-style: decimal; padding-left: 1.25rem; margin-bottom: 0.75rem; }
+  .durak-guide ul { list-style: disc; padding-left: 1.25rem; margin-bottom: 0.75rem; }
+  .durak-guide li { margin-bottom: 0.35rem; }
+  .durak-guide a { color: rgb(37 99 235); text-decoration: underline; text-underline-offset: 2px; }
+  :global(.dark) .durak-guide h2 { color: rgb(255 255 255); }
+  :global(.dark) .durak-guide a { color: rgb(147 197 253); }
+  .durak-guide .guide-dd { margin-top: 0.75rem; border: 1px solid rgb(229 231 235); border-radius: 0.75rem; background: rgb(255 255 255 / 0.7); }
+  .durak-guide .guide-dd summary h2 { display: inline; margin: 0; font-size: 1rem; }
+  .durak-guide .guide-dd summary::marker { color: rgb(156 163 175); }
+  .durak-guide .guide-dd-body { padding: 0 1rem 0.5rem; }
+  :global(.dark) .durak-guide .guide-dd { border-color: rgb(55 65 81); background: rgb(31 41 55 / 0.6); }
+</style>
